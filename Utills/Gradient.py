@@ -25,6 +25,3 @@ def show_gradient(image_path):
     cv2.waitKey(0)
 
 
-image_path = r'..\Dataset\BreaKHis_v2\40X\malignant\SOB_M_DC-14-2773-40-003.png'  # Replace with your image path
-show_gradient(image_path)
-print("Gradient computation completed.")
